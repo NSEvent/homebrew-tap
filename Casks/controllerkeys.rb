@@ -1,6 +1,6 @@
 cask "controllerkeys" do
-  version "2.12.1"
-  sha256 "dead56d23e229882985011d07e1d1f636d5bbaf264caa99ad04f7d4cf98a7392"
+  version "2.12.2"
+  sha256 "667e47b41f4d4a4552e3b9accd83e681dac86ed1b839749476bb948daaa7a9bd"
 
   url "https://github.com/NSEvent/xbox-controller-mapper/releases/download/v#{version}/ControllerKeys-#{version}.dmg"
   name "ControllerKeys"
